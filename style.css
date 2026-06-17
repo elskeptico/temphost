@@ -1,0 +1,96 @@
+    @font-face {
+    font-family: 'Minion';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Regular'), url('fonts/minion/MinionPro-Regular.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion';
+    font-style: italic;
+    font-weight: normal;
+    src: local('Minion Pro Italic'), url('fonts/minion/MinionPro-It.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion Pro Medium';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Medium'), url('fonts/minion/MinionPro-Medium.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion Pro Medium Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Medium Italic'), url('fonts/minion/MinionPro-MediumIt.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion Pro Semibold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Semibold'), url('fonts/minion/MinionPro-Semibold.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion Pro Semibold Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Semibold Italic'), url('fonts/minion/MinionPro-SemiboldIt.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion Pro Bold Condensed';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Bold Condensed'), url('fonts/minion/MinionPro-BoldCn.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion';
+    font-style: normal;
+    font-weight: bold;
+    src: local('Minion Pro Bold'), url('fonts/minion/MinionPro-Bold.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion Pro Bold Condensed Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Minion Pro Bold Condensed Italic'), url('fonts/minion/MinionPro-BoldCnIt.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Minion';
+    font-style: italic;
+    font-weight: bold;
+    src: local('Minion Pro Bold Italic'), url('fonts/minion/MinionPro-BoldIt.woff') format('woff');
+    }
+
+body {
+   margin: 0;
+   padding: 0; 
+}
+
+.titlecard {
+    background-image: radial-gradient(circle, #262226, #10162a);
+    margin: 0;
+    padding: 0;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Minion', 'Times New Roman', Times, serif;
+}
+
