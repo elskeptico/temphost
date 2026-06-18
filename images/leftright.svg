@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="left-right-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 583.33 516.67">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #d47607;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 50px;
+      }
+    </style>
+  </defs>
+  <polyline id="primary" class="cls-1" points="458.33 491.67 558.33 391.67 458.33 291.67"/>
+  <path id="primary-2" class="cls-1" d="M558.33,391.67H25M25,125h533.33"/>
+  <polyline id="primary-3" class="cls-1" points="125 25 25 125 125 225"/>
+</svg>

@@ -82,6 +82,10 @@ body {
    padding: 0; 
 }
 
+p {
+  font-family: Verdana, Tahoma, sans-serif;
+}
+
 .titlecard {
     background-image: radial-gradient(circle, #262226, #10162a);
     margin: 0;
@@ -94,3 +98,92 @@ body {
     font-family: 'Minion', 'Times New Roman', Times, serif;
 }
 
+
+
+.center {
+  text-align: center;
+  width:100vw;
+}
+
+.info img{
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    margin-left: 15%;
+}
+
+.titlecard h1 {
+  font-size: 4em;
+}
+
+.titlecard p {
+  font-size: 1.5em;
+  margin-left: 0;
+
+}
+
+.info {
+  display: flex;
+  margin-top: 10%;
+}
+
+.infotext {
+  width: 50vw;
+  margin-left: 100px;
+}
+
+.orangeborder {
+  border-left: 5px solid #d47607;
+  margin: 60px;
+  margin-left: 15%;
+  font-size: 3em;
+}
+
+h1 {
+  font-family: 'Minion', 'Times New Roman', Times, serif;
+}
+
+.fullinfo {
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #10162a; 
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #262226; 
+}
+
+/* media queries */
+@media (max-width: 979px) {
+  .info {
+    display:inline;
+  }
+  .info img {
+    height: 300px;
+    width: 300px;
+  }
+  .orangeborder {
+    font-size: 1.75em;
+  }
+  .infotext h1 {
+    font-size: 1.75em;
+    text-align: center;
+  }
+  .infotext p {
+    text-align: center;
+  }
+  .infotext {
+    width: 100vw;
+    margin-left: 0;
+  }
+}
