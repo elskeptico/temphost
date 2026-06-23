@@ -96,16 +96,23 @@ p {
     justify-content: center;
     color: white;
     font-family: 'Minion', 'Times New Roman', Times, serif;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
-
+.inlineimage {
+  width: 20px;
+  height: 20px;
+}
 
 .center {
   text-align: center;
   width:100vw;
 }
 
-.info img{
+.roundimage{
     border-radius: 50%;
     width: 400px;
     height: 400px;
@@ -168,7 +175,7 @@ h1 {
   .info {
     display:inline;
   }
-  .info img {
+  .roundimage {
     height: 300px;
     width: 300px;
   }
@@ -185,5 +192,11 @@ h1 {
   .infotext {
     width: 100vw;
     margin-left: 0;
+  }
+  .titlecard {
+    background-attachment: scroll;
+  }
+  .fullinfo {
+    height: 142dvh;
   }
 }
